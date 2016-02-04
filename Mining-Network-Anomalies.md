@@ -17,13 +17,13 @@ In the present world huge amounts of data are stored and transferred from one lo
 Types of anomaly detection
 schemes
 * Graphical & Statistical-based
-+ Dimensional plots (e.g. box plot, scatter ploy etc.)
-+ Convex Hull Method
-+ Statistical Tests (e.g. Likelihood)
+     + Dimensional plots (e.g. box plot, scatter ploy etc.)
+     + Convex Hull Method
+     + Statistical Tests (e.g. Likelihood)
 * Distance-based
-+ Nearest-neighbor based
-+ Density based
-+ Clustering based
+     + Nearest-neighbor based
+     + Density based
+     + Clustering based
 * Model-based
 
 

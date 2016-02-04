@@ -14,22 +14,22 @@ In the present world huge amounts of data are stored and transferred from one lo
 * Finding needle in a haystack
 
 # Taxonomy [2]
-* Types of anomaly detection
+Types of anomaly detection
 schemes
-** Graphical & Statistical-based
-*** Dimensional plots (e.g. box plot, scatter ploy etc.)
-*** Convex Hull Method
-*** Statistical Tests (e.g. Likelihood)
-** Distance-based
-*** Nearest-neighbor based
-*** Density based
-*** Clustering based
-** Model-based
+* Graphical & Statistical-based
++ Dimensional plots (e.g. box plot, scatter ploy etc.)
++ Convex Hull Method
++ Statistical Tests (e.g. Likelihood)
+* Distance-based
++ Nearest-neighbor based
++ Density based
++ Clustering based
+* Model-based
 
 
 
 # REFERENCES
-[1] Shikha Agrawal, Jitendra Agrawal, Survey on Anomaly Detection using Data Mining Techniques, Procedia Computer Science, Volume 60, 2015, Pages 708-713, ISSN 1877-0509, http://dx.doi.org/10.1016/j.procs.2015.08.220.
+1. Shikha Agrawal, Jitendra Agrawal, Survey on Anomaly Detection using Data Mining Techniques, Procedia Computer Science, Volume 60, 2015, Pages 708-713, ISSN 1877-0509, http://dx.doi.org/10.1016/j.procs.2015.08.220.
 (http://www.sciencedirect.com/science/article/pii/S1877050915023479)
 Keywords: Anomaly Detection; Clustering; Classification; Data Mining; Intrusion Detection System.
-[2] https://www-users.cs.umn.edu/~kumar/dmbook/dmslides/chap10_anomaly_detection.pdf
+2. https://www-users.cs.umn.edu/~kumar/dmbook/dmslides/chap10_anomaly_detection.pdf

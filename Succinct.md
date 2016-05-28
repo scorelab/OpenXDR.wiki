@@ -8,7 +8,7 @@ We can perform Search operations on Succinct as in other indexed based search en
 
 Succinct comes as a standalone system, a Spark package and a library. We can use whichever that suits our needs. 
 
-[[https://github.com/scorelab/OpenADS.wiki/blob/master/img/Succinct.png]]
+[[https://raw.githubusercontent.com/wiki/scorelab/OpenADS/img/Succinct.png]]
 
 ##Tradeoffs
 
